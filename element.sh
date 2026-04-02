@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bas
 
 PSQL="psql --username=freecodecamp --dbname=periodic_table -t --no-align -c"
 
